@@ -159,9 +159,7 @@ still on the out-of-time months. That downward slope is normal and expected — 
 ageing as fraud patterns change. Then read `Top_Decile_Recall`: that is the business number, "what
 fraction of all fraud do we catch if we investigate only the riskiest 10%?"
 
-> Be careful with the `Precision` / `Recall` / `F1` columns right now — each dataset currently uses
-> its own tuned threshold, so they are not comparable across rows. This is a known issue
-> (ARCHITECTURE.md, limitation 5).
+
 
 ### Step 4 — Understand the autoencoder, because it is different (7 min)
 
